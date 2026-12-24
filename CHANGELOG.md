@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.3.0 — Right numbers, clearer words (2026-12-24)
+
+- **Restore on a new phone** now brings back the profile and targets, not only the entries.
+- **History** names its months, puts each day under its weekday, and opens a day right under its month. It used to open at the very bottom, out of sight.
+- **Body fat was wrong.** The formula takes centimetres and was given inches, so results came out far too low (one checked example: 4.5% instead of 27.4%). It now agrees with the separate inch-based Navy equations to within half a point.
+- **Daily burn** uses the average steps of the last 7 finished days. It used today's unfinished count, so every morning looked like a day on the sofa.
+- **Waist-to-height** keeps two decimals, because the usual goal is 0.5 and one decimal hid which side of it you were on.
+- **Bedtimes around midnight** count as minutes apart, not a day apart.
+- **Recovery message** shows the real difference from normal in percent.
+- **Weight forecast** fits a line through the last 28 days instead of joining the first and last weigh-in.
+- **Weekly report** compares sessions fairly with the week before.
+- **Screens:** the honesty checklist is a proper list, history day numbers are readable, pinch-zoom works, the food chart leaves out the unfinished day.
+
+
 ## v1.2.2 — Animations checked one by one again (2026-11-11)
 
 - **One-arm dumbbell row** shows the one-arm row on a bench (it showed a two-arm bent-over row).

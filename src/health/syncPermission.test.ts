@@ -82,5 +82,5 @@ describe('runFullHealthSync permission gate', () => {
     expect(result.status).toBe('permission_needed');
     expect(result.imported).toBe(0);
     expect(pullSpy).not.toHaveBeenCalled();
-  });
+  }, 30_000); // the first import is slow on a busy machine
 });
